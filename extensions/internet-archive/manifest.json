@@ -1,0 +1,7 @@
+{
+  "id": "internet-archive",
+  "name": "Internet Archive",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "domains": ["archive.org", "*.archive.org"]
+}

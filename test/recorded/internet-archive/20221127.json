@@ -1,0 +1,65 @@
+{
+ "metadata": {
+  "identifier": "20221127",
+  "title": "► Les Échangeurs d'airs ● 27 novembre 2022",
+  "creator": "Les Échangeurs d'airs",
+  "date": "2022-11-25",
+  "year": "2022",
+  "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "collection": [
+   "opensource_audio",
+   "community"
+  ],
+  "mediatype": "audio"
+ },
+ "files": [
+  {
+   "name": "O Paon.jpg",
+   "source": "original",
+   "format": "JPEG",
+   "size": "252339"
+  },
+  {
+   "name": "Version pour casque d'écoute.flac",
+   "source": "original",
+   "format": "24bit Flac",
+   "size": "1395625539",
+   "length": "6486",
+   "title": "Version pour casque d'écoute",
+   "track": "01"
+  },
+  {
+   "name": "Version pour casque d'écoute.mp3",
+   "source": "derivative",
+   "original": "Version pour casque d'écoute.flac",
+   "format": "VBR MP3",
+   "size": "165221459",
+   "length": "6486.03",
+   "title": "Version pour casque d'écoute"
+  },
+  {
+   "name": "Version standard.flac",
+   "source": "original",
+   "format": "24bit Flac",
+   "size": "1355680993",
+   "length": "6486",
+   "title": "Version standard",
+   "track": "02"
+  },
+  {
+   "name": "Version standard.mp3",
+   "source": "derivative",
+   "original": "Version standard.flac",
+   "format": "VBR MP3",
+   "size": "158651699",
+   "length": "6486.03",
+   "title": "Version standard"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "format": "Item Tile",
+   "size": "10306"
+  }
+ ]
+}

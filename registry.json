@@ -1,0 +1,14 @@
+{
+  "extensions": [
+    {
+      "id": "internet-archive",
+      "name": "Internet Archive",
+      "sha256": "3d6d47fb45ac23f285f340ae65c69dcba8a34c12bdfc72528bd59936e7fbad69",
+      "url": "https://raw.githubusercontent.com/Kizter/iwaks-extensions/HEAD/internet-archive-1.0.0.iwx",
+      "version": "1.0.0"
+    }
+  ],
+  "format": "iwaks-registry",
+  "name": "Iwaks Extensions",
+  "version": 1
+}

@@ -1,0 +1,133 @@
+{
+ "metadata": {
+  "identifier": "EMoA_AllanMiller_2023-07-27",
+  "title": "Allen Miller,  2023-07-27, Everson Museum of Art",
+  "creator": "Bob Marino",
+  "date": "2023-07-27",
+  "year": "2023",
+  "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "collection": [
+   "hifidelity_potpourri",
+   "hifidelity"
+  ],
+  "mediatype": "audio"
+ },
+ "files": [
+  {
+   "name": "Allan Miller.jpg",
+   "source": "original",
+   "format": "JPEG",
+   "size": "72482"
+  },
+  {
+   "name": "AllanMiller2023-07-27_t01.flac",
+   "source": "original",
+   "format": "24bit Flac",
+   "size": "8997083",
+   "length": "59.41",
+   "title": "Intro",
+   "creator": "Allen Miller",
+   "artist": "Alan Miller",
+   "album": "Allan Miller at the Everson 2023-07-27",
+   "track": "01",
+   "genre": "Classical"
+  },
+  {
+   "name": "AllanMiller2023-07-27_t01.mp3",
+   "source": "derivative",
+   "original": "AllanMiller2023-07-27_t01.flac",
+   "format": "VBR MP3",
+   "size": "1256231",
+   "length": "00:59",
+   "title": "Intro",
+   "creator": "Alan Miller",
+   "album": "Allan Miller at the Everson 2023-07-27",
+   "track": "01",
+   "genre": "Classical"
+  },
+  {
+   "name": "AllanMiller2023-07-27_t02.flac",
+   "source": "original",
+   "format": "24bit Flac",
+   "size": "18919379",
+   "length": "123.92",
+   "title": "Bach, Minuet in G, BWV (Bach Works Category) anh 114",
+   "creator": "Alan Miller",
+   "artist": "Alan Miller",
+   "album": "Allan Miller at the Everson 2023-07-27",
+   "track": "02",
+   "genre": "Classical"
+  },
+  {
+   "name": "AllanMiller2023-07-27_t02.mp3",
+   "source": "derivative",
+   "original": "AllanMiller2023-07-27_t02.flac",
+   "format": "VBR MP3",
+   "size": "2617815",
+   "length": "02:04",
+   "title": "Bach, Minuet in G, BWV (Bach Works Category) anh 114",
+   "creator": "Alan Miller",
+   "album": "Allan Miller at the Everson 2023-07-27",
+   "track": "02",
+   "genre": "Classical"
+  },
+  {
+   "name": "AllanMiller2023-07-27_t03.flac",
+   "source": "original",
+   "format": "24bit Flac",
+   "size": "32111642",
+   "length": "211.52",
+   "title": "Mozart, Minuet and Trio in G, Kochel 1",
+   "creator": "Alan Miller",
+   "artist": "Alan Miller",
+   "album": "Allan Miller at the Everson 2023-07-27",
+   "track": "03",
+   "genre": "Classical"
+  },
+  {
+   "name": "AllanMiller2023-07-27_t03.mp3",
+   "source": "derivative",
+   "original": "AllanMiller2023-07-27_t03.flac",
+   "format": "VBR MP3",
+   "size": "4457679",
+   "length": "03:32",
+   "title": "Mozart, Minuet and Trio in G, Kochel 1",
+   "creator": "Alan Miller",
+   "album": "Allan Miller at the Everson 2023-07-27",
+   "track": "03",
+   "genre": "Classical"
+  },
+  {
+   "name": "AllanMiller2023-07-27_t04.flac",
+   "source": "original",
+   "format": "24bit Flac",
+   "size": "39443787",
+   "length": "256.37",
+   "title": "Beethoven, \"Fur Elise\", or \"Bagatelle number 25 in A minor\"",
+   "creator": "Alan Miller",
+   "artist": "Alan Miller",
+   "album": "Allan Miller at the Everson 2023-07-27",
+   "track": "04",
+   "genre": "Classical"
+  },
+  {
+   "name": "AllanMiller2023-07-27_t04.mp3",
+   "source": "derivative",
+   "original": "AllanMiller2023-07-27_t04.flac",
+   "format": "VBR MP3",
+   "size": "5444390",
+   "length": "04:16",
+   "title": "Beethoven, \"Fur Elise\", or \"Bagatelle number 25 in A minor\"",
+   "creator": "Alan Miller",
+   "album": "Allan Miller at the Everson 2023-07-27",
+   "track": "04",
+   "genre": "Classical"
+  },
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "format": "Item Tile",
+   "size": "9370"
+  }
+ ]
+}

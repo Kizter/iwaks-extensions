@@ -1,0 +1,60 @@
+{
+ "response": {
+  "numFound": 14,
+  "start": 0,
+  "docs": [
+   {
+    "collection": [
+     "JoeRussosAlmostDead",
+     "etree"
+    ],
+    "creator": "Joe Russo's Almost Dead",
+    "identifier": "jrad2019-04-26.cmc621.cmc64.sbd.matrix.flac24",
+    "title": "Joe Russo's Almost Dead Live at Mardi Gras World Ballroom on 2019-04-26"
+   },
+   {
+    "collection": [
+     "hifidelity_potpourri",
+     "hifidelity"
+    ],
+    "creator": "Bob Marino",
+    "identifier": "EMoA_AllanMiller_2023-07-27",
+    "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "title": "Allen Miller, 2023-07-27, Everson Museum of Art"
+   },
+   {
+    "collection": [
+     "opensource_audio",
+     "community"
+    ],
+    "creator": "Les Échangeurs d'airs",
+    "identifier": "20221127",
+    "licenseurl": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "title": "► Les Échangeurs d'airs ● 27 novembre 2022"
+   },
+   {
+    "collection": [
+     "DiscoBiscuits",
+     "etree"
+    ],
+    "creator": "Disco Biscuits",
+    "identifier": "db2007-10-12._KLowe_24bit",
+    "title": "Disco Biscuits Live at Lunar Stage - Echo Project on 2008-10-12"
+   },
+   {
+    "collection": [
+     "opensource"
+    ],
+    "creator": [
+     "Youra Guller",
+     "The Listening Room",
+     "WQXR",
+     "Robert Sherman"
+    ],
+    "identifier": "1971.02.22-wqxr-the-listening-room-with-robert-sherman-and-guest-youra-guller",
+    "licenseurl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "title": "WQXR - The Listening Room with Robert Sherman and guest Youra Guller - February 22nd, 1971"
+   }
+  ]
+ }
+}

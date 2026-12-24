@@ -1,0 +1,114 @@
+{
+ "metadata": {
+  "identifier": "db2007-10-12._KLowe_24bit",
+  "title": "Disco Biscuits Live at Lunar Stage - Echo Project on 2008-10-12",
+  "creator": "Disco Biscuits",
+  "date": "2008-10-12",
+  "year": "2008",
+  "collection": [
+   "DiscoBiscuits",
+   "etree"
+  ],
+  "mediatype": "etree"
+ },
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "format": "Item Tile",
+   "size": "2444"
+  },
+  {
+   "name": "db2007-10-12set1t01_24.flac",
+   "source": "original",
+   "format": "24bit Flac",
+   "size": "680836216",
+   "length": "1927.08",
+   "title": "Run Like Hell (1) ->",
+   "creator": "Disco Biscuits",
+   "album": "2008-10-12 - Lunar Stage - Echo Project",
+   "track": "01"
+  },
+  {
+   "name": "db2007-10-12set1t01_24.mp3",
+   "source": "derivative",
+   "original": "db2007-10-12set1t01_24.flac",
+   "format": "VBR MP3",
+   "size": "47987200",
+   "length": "32:07",
+   "title": "Run Like Hell (1) ->",
+   "creator": "Disco Biscuits",
+   "album": "2008-10-12 - Lunar Stage - Echo Project",
+   "track": "01"
+  },
+  {
+   "name": "db2007-10-12set1t02_24.flac",
+   "source": "original",
+   "format": "24bit Flac",
+   "size": "248356165",
+   "length": "703.01",
+   "title": "Story of the World (><) ->",
+   "creator": "Disco Biscuits",
+   "album": "2008-10-12 - Lunar Stage - Echo Project",
+   "track": "02"
+  },
+  {
+   "name": "db2007-10-12set1t02_24.mp3",
+   "source": "derivative",
+   "original": "db2007-10-12set1t02_24.flac",
+   "format": "VBR MP3",
+   "size": "17608192",
+   "length": "11:43",
+   "title": "Story of the World (><) ->",
+   "creator": "Disco Biscuits",
+   "album": "2008-10-12 - Lunar Stage - Echo Project",
+   "track": "02"
+  },
+  {
+   "name": "db2007-10-12set1t03_24.flac",
+   "source": "original",
+   "format": "24bit Flac",
+   "size": "399512033",
+   "length": "1138.81",
+   "title": "Basis for a Day",
+   "creator": "Disco Biscuits",
+   "album": "2008-10-12 - Lunar Stage - Echo Project",
+   "track": "03"
+  },
+  {
+   "name": "db2007-10-12set1t03_24.mp3",
+   "source": "derivative",
+   "original": "db2007-10-12set1t03_24.flac",
+   "format": "VBR MP3",
+   "size": "28010496",
+   "length": "18:58",
+   "title": "Basis for a Day",
+   "creator": "Disco Biscuits",
+   "album": "2008-10-12 - Lunar Stage - Echo Project",
+   "track": "03"
+  },
+  {
+   "name": "db2007-10-12set2t01_24.flac",
+   "source": "original",
+   "format": "24bit Flac",
+   "size": "841052918",
+   "length": "2457.25",
+   "title": "Save the Robots ->",
+   "creator": "Disco Biscuits",
+   "album": "2008-10-12 - Lunar Stage - Echo Project",
+   "track": "04"
+  },
+  {
+   "name": "db2007-10-12set2t01_24.mp3",
+   "source": "derivative",
+   "original": "db2007-10-12set2t01_24.flac",
+   "format": "VBR MP3",
+   "size": "60313088",
+   "length": "40:57",
+   "title": "Save the Robots ->",
+   "creator": "Disco Biscuits",
+   "album": "2008-10-12 - Lunar Stage - Echo Project",
+   "track": "04"
+  }
+ ]
+}

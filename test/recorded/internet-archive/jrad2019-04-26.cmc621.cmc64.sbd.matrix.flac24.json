@@ -1,0 +1,132 @@
+{
+ "metadata": {
+  "identifier": "jrad2019-04-26.cmc621.cmc64.sbd.matrix.flac24",
+  "title": "Joe Russo's Almost Dead Live at Mardi Gras World Ballroom on 2019-04-26",
+  "creator": "Joe Russo's Almost Dead",
+  "date": "2019-04-26",
+  "year": "2019",
+  "collection": [
+   "JoeRussosAlmostDead",
+   "etree"
+  ],
+  "mediatype": "etree"
+ },
+ "files": [
+  {
+   "name": "__ia_thumb.jpg",
+   "source": "original",
+   "format": "Item Tile",
+   "size": "29381"
+  },
+  {
+   "name": "jrad nola april-2.jpg",
+   "source": "original",
+   "format": "JPEG",
+   "size": "13477033"
+  },
+  {
+   "name": "jrad2019-04-26.cmc621.cmc64.sbd.matrix-s1t01.flac",
+   "source": "original",
+   "format": "24bit Flac",
+   "size": "83698504",
+   "length": "231.64",
+   "title": "Marco Solo @ ->",
+   "creator": "Joe Russo's Almost Dead",
+   "artist": "Joe Russo's Almost Dead",
+   "album": "2019-04-26 - Mardi Gras World Ballroom",
+   "track": "01",
+   "genre": "Rock"
+  },
+  {
+   "name": "jrad2019-04-26.cmc621.cmc64.sbd.matrix-s1t01.mp3",
+   "source": "derivative",
+   "original": "jrad2019-04-26.cmc621.cmc64.sbd.matrix-s1t01.flac",
+   "format": "VBR MP3",
+   "size": "4881468",
+   "length": "03:51",
+   "title": "Marco Solo @ ->",
+   "creator": "Joe Russo's Almost Dead",
+   "album": "2019-04-26 Mardi Gras World Ballroom, New Orleans, LA (SBD + mk21 + mk4 - 24 bit)",
+   "track": "01",
+   "genre": "Rock"
+  },
+  {
+   "name": "jrad2019-04-26.cmc621.cmc64.sbd.matrix-s1t02.flac",
+   "source": "original",
+   "format": "24bit Flac",
+   "size": "121871889",
+   "length": "304.4",
+   "title": "Not Fade Away Jam %% ->",
+   "creator": "Joe Russo's Almost Dead",
+   "artist": "Joe Russo's Almost Dead",
+   "album": "2019-04-26 - Mardi Gras World Ballroom",
+   "track": "02",
+   "genre": "Rock"
+  },
+  {
+   "name": "jrad2019-04-26.cmc621.cmc64.sbd.matrix-s1t02.mp3",
+   "source": "derivative",
+   "original": "jrad2019-04-26.cmc621.cmc64.sbd.matrix-s1t02.flac",
+   "format": "VBR MP3",
+   "size": "7303046",
+   "length": "05:04",
+   "title": "Not Fade Away Jam %% ->",
+   "creator": "Joe Russo's Almost Dead",
+   "album": "2019-04-26 Mardi Gras World Ballroom, New Orleans, LA (SBD + mk21 + mk4 - 24 bit)",
+   "track": "02",
+   "genre": "Rock"
+  },
+  {
+   "name": "jrad2019-04-26.cmc621.cmc64.sbd.matrix-s1t03.flac",
+   "source": "original",
+   "format": "24bit Flac",
+   "size": "584758877",
+   "length": "1644.12",
+   "title": "Cats Under The Stars ->",
+   "creator": "Joe Russo's Almost Dead",
+   "artist": "Joe Russo's Almost Dead",
+   "album": "2019-04-26 - Mardi Gras World Ballroom",
+   "track": "03",
+   "genre": "Rock"
+  },
+  {
+   "name": "jrad2019-04-26.cmc621.cmc64.sbd.matrix-s1t03.mp3",
+   "source": "derivative",
+   "original": "jrad2019-04-26.cmc621.cmc64.sbd.matrix-s1t03.flac",
+   "format": "VBR MP3",
+   "size": "38144867",
+   "length": "27:24",
+   "title": "Cats Under The Stars ->",
+   "creator": "Joe Russo's Almost Dead",
+   "album": "2019-04-26 Mardi Gras World Ballroom, New Orleans, LA (SBD + mk21 + mk4 - 24 bit)",
+   "track": "03",
+   "genre": "Rock"
+  },
+  {
+   "name": "jrad2019-04-26.cmc621.cmc64.sbd.matrix-s1t04.flac",
+   "source": "original",
+   "format": "24bit Flac",
+   "size": "242370180",
+   "length": "649.75",
+   "title": "Me & My Uncle >",
+   "creator": "Joe Russo's Almost Dead",
+   "artist": "Joe Russo's Almost Dead",
+   "album": "2019-04-26 - Mardi Gras World Ballroom",
+   "track": "04",
+   "genre": "Rock"
+  },
+  {
+   "name": "jrad2019-04-26.cmc621.cmc64.sbd.matrix-s1t04.mp3",
+   "source": "derivative",
+   "original": "jrad2019-04-26.cmc621.cmc64.sbd.matrix-s1t04.flac",
+   "format": "VBR MP3",
+   "size": "15394418",
+   "length": "10:49",
+   "title": "Me & My Uncle >",
+   "creator": "Joe Russo's Almost Dead",
+   "album": "2019-04-26 Mardi Gras World Ballroom, New Orleans, LA (SBD + mk21 + mk4 - 24 bit)",
+   "track": "04",
+   "genre": "Rock"
+  }
+ ]
+}
