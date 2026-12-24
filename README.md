@@ -21,6 +21,12 @@ marks themselves, and nobody here checks them.
 archive.org can be slow. A search opens several albums and may take 5 to 20
 seconds.
 
+## Make your own
+
+Anyone can make a repo that Iwaks can add. The
+[guide](https://github.com/Kizter/iwaks/blob/main/docs/extensions.md) has a
+template to start from.
+
 ## Working on an extension
 
 Each folder in `extensions/` has a `manifest.json`, an `index.js` and perhaps an
